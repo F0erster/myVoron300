@@ -17,8 +17,10 @@ My own mount for the Beacon probe on the Fysetc CNC shuttle of the StealthChange
 
 ## Description
 
-<!-- TODO: what it does differently from cekim's mount, features -->
-- …
+- **Two printed parts instead of several:** cekim-git's mount is split into more pieces. This one is designed as
+  two parts, to make it **stiffer** and **simpler** to print and assemble.
+
+<!-- TODO: more details once the design is done -->
 
 ## Files
 

@@ -16,8 +16,8 @@ Modified version of the StealthChanger tool backplate for the A4T toolhead famil
 
 ## What I changed
 
-<!-- TODO: describe your changes and why -->
-- …
+- **Mounting hole spacing fixed for A4Tv2:** the original holes were off by about 0.1 mm compared to A4Tv2. I moved them so the backplate lines up properly.
+- **Custom support geometry added:** built-in supports at the corners of the top overhang. The part prints more cleanly and warps less there.
 
 ## Files
 
@@ -31,7 +31,7 @@ Modified version of the StealthChanger tool backplate for the A4T toolhead famil
 <!-- TODO -->
 - Material:
 - Orientation:
-- Supports:
+- Supports: custom support geometry is built into the model for the top overhang corners
 
 ## Hardware
 

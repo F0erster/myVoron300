@@ -9,15 +9,17 @@ Modified version of the WristWatch G2 front body with the ECAS (push-in fitting)
 | | |
 |---|---|
 | **Project** | [WristWatch G2 Extruder](https://github.com/tetsu97/WristWatch-G2-Extruder) by [tetsu97](https://github.com/tetsu97), based on the WristWatch extruder designed by [bythorsthunder](https://github.com/bythorsthunder) |
-| **Original part** | [`STLs/Front_Body_ECAS.stl`](https://github.com/tetsu97/WristWatch-G2-Extruder/blob/8b24c22c8f4301a6d1c691f4ccfa295f3dcf43f3/STLs/Front_Body_ECAS.stl) <!-- TODO: or STLs/XOL2/Front_Body_ECAS_XOL2.stl, keep the one you modified --> |
+| **Original part** | [`STLs/Front_Body_ECAS.stl`](https://github.com/tetsu97/WristWatch-G2-Extruder/blob/8b24c22c8f4301a6d1c691f4ccfa295f3dcf43f3/STLs/Front_Body_ECAS.stl) |
 | **Original CAD** | [`CAD/Wristwatch_G2.step`](https://github.com/tetsu97/WristWatch-G2-Extruder/blob/8b24c22c8f4301a6d1c691f4ccfa295f3dcf43f3/CAD/Wristwatch_G2.step) |
 | **Based on commit** | [`8b24c22`](https://github.com/tetsu97/WristWatch-G2-Extruder/tree/8b24c22c8f4301a6d1c691f4ccfa295f3dcf43f3) (2024-05-14) |
 | **License** | [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html) |
 
 ## What I changed
 
-<!-- TODO: describe your changes and why -->
-- …
+- **Small geometry changes** to make the part easier to print.
+- **Custom support geometry added** under the overhang.
+
+<!-- TODO: pictures will follow in images/ -->
 
 ## Files
 
@@ -31,7 +33,7 @@ Modified version of the WristWatch G2 front body with the ECAS (push-in fitting)
 <!-- TODO -->
 - Material:
 - Orientation:
-- Supports:
+- Supports: custom support geometry is built into the model for the overhang
 
 ## Hardware
 

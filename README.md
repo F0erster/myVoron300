@@ -15,7 +15,7 @@ Inside each section the parts are sorted by the project they belong to or fit on
 
 | Part | Based on | Original author | License | Status |
 |---|---|---|---|---|
-| [UHF Hotend Fan Duct](remixes/A4Tv2/UHF-Hotend-Fan-Duct/) | [A4Tv2](https://github.com/DW-Tas/A4Tv2) | DW-Tas | CC BY-NC-SA 4.0 | 🚧 WIP |
+| [4015 Ducts (Peopoly 4015 fans)](remixes/A4Tv2/4015-Ducts/) | [A4Tv2](https://github.com/DW-Tas/A4Tv2) | DW-Tas | CC BY-NC-SA 4.0 | 🚧 WIP |
 | [A4T Backplate](remixes/StealthChanger/A4T-Backplate/) | [StealthChanger](https://github.com/DraftShift/StealthChanger) | DraftShift | GPL-3.0 | 🚧 WIP |
 | [Front Body ECAS](remixes/WristWatch-G2/Front-Body-ECAS/) | [WristWatch G2](https://github.com/tetsu97/WristWatch-G2-Extruder) | tetsu97 / bythorsthunder | GPL-3.0 | 🚧 WIP |
 

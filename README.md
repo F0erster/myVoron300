@@ -1,5 +1,5 @@
-# myVoron300
-Report and Backup Repo for my Voron 300 Project
+# Voron300
+Collection of my Voron mods and improvements of mods
 
 ## Printed parts
 
